@@ -4,7 +4,7 @@ def introduce_member(
     name="Hannah Sameh",
     department="Chemical Engineering",
     university="Cairo University",
-    interest="Separation processes and sustainable waste management",
+    interest="Chemistry, Crafts and art",
 ):
     print("=== AIChE Cairo University Chapter ===")
     print(f"Name: {name}")
@@ -13,3 +13,5 @@ def introduce_member(
     print(f"Technical Interest: {interest}")
 
 introduce_member()
+
+
